@@ -1,0 +1,403 @@
+/* Base styles */
+body {
+    background-color: black;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Header */
+.header {
+    width: 100vw;
+    height: 7vh;
+    border-bottom: 1px solid white;
+}
+
+.upper {
+    display: flex;
+    align-items: center;
+    margin: 3px 10px;
+    gap: 28px;
+    padding: 4px;
+}
+
+.circle-button {
+    width: 42px;
+    height: 40px;
+    background-color: #252424;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.circle-button img {
+    width: 30px;
+    height: 30px;
+}
+
+.circle-button:hover {
+    background-color: #333333;
+}
+
+.search-button {
+    width: 422px;
+    height: 40px;
+    background-color: #1f1f1f;
+    border: none;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: background 0.3s;
+    padding: 10px;
+    color: white;
+    margin-left: 30px;
+}
+
+.search-button img {
+    height: 22px;
+    width: 22px;
+}
+
+.search-button input {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 14px;
+    flex: 1;
+    margin: 0 10px;
+}
+
+.search-button h1 {
+    background: #fff;
+    height: 25px;
+    width: 1px;
+    margin-left: 10px;
+}
+
+.buttons {
+    padding-left: 100px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.buttons button {
+    height: 30px;
+    background-color: black;
+    border: none;
+    color: white;
+    padding: 0 12px;
+    cursor: pointer;
+}
+
+.buttons .install {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.buttons img {
+    height: 15px;
+}
+
+.buttons .login {
+    background-color: white;
+    color: black;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.container {
+    display: flex;
+    height: 93vh;
+}
+
+/* Left section */
+
+.left {
+     background-color: #121212;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    /* Prevents horizontal scroll */
+}
+
+
+.library {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.library img {
+    height: 16px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+
+.playlist,
+.poadcast {
+    background-color: #242424;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.playlist:hover,
+.poadcast:hover {
+    background-color: #2a2a2a;
+}
+
+
+.right {
+    width: 100vw;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+
+.footor {
+    position: relative;
+    bottom: 0px;
+
+}
+
+.allcards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.trending {
+    overflow-y: scroll;
+    padding-bottom: 60px;
+    width: 100%;
+}
+
+
+.card {
+    background-color: #181818;
+    border-radius: 12px;
+    width: 180px;
+    height: 300px;
+    padding: 16px;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, margin 0.2s ease;
+    cursor: pointer;
+}
+
+.allcards {
+    width: 100%;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    flex-shrink: 0;
+}
+
+.card h2,
+.card p {
+    margin: 0;
+    padding: 4px 0;
+}
+
+.card-content {
+    flex: 1;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #000 #181818;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    margin: 4px;
+}
+
+.playbar {
+
+    background-color: #21221f;
+
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    border-top: 1px solid #333;
+    border-radius: 15px;
+    box-sizing: border-box;
+
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    height: 50px;
+
+}
+.abovebar{
+    display: flex;
+    justify-content: space-between
+    ;
+}
+
+.songinfo,
+.songtime {
+    color: white;
+    font-size: 14px;
+    width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.subbuttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.subbuttons button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.subbuttons img {
+    width: 28px;
+    height: 28px;
+    filter: invert(1);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.subbuttons img:hover {
+    transform: scale(1.2);
+}
+
+
+.subbuttons img:hover {
+    transform: scale(1.2);
+}
+
+.songList ul {
+    list-style: none;
+    padding: 0 12px;
+    margin: 0;
+    overflow: scroll;
+    height: 800px;
+    scrollbar-color: black;
+    cursor: pointer;
+
+
+}
+
+.songList ul li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border-bottom: 1px solid #444;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 12px;
+    border: 1px solid white;
+    cursor: pointer;
+
+}
+
+
+
+
+.playnow img {
+    height: 20px;
+}
+
+.playnow {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 6px;
+    border: 1px solid white;
+    border-radius: 4px;
+    white-space: nowrap;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+
+
+.playnow span {
+    font-size: 15px;
+    width: 64px;
+    display: flex;
+
+}
+
+.left-icon img {
+    height: 20px;
+    width: 20px;
+    display: flex;
+}
+
+.info {
+    flex: 1;
+    overflow: hidden;
+}
+
+.songname {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.songList.info {
+    font-size: 13px;
+    width: 344px;
+}
+
+.songList {
+    height: 644px;
+    overflow: auto;
+}
+
+.seekbar {
+  height: 4px;
+  background: red;
+  border-radius: 2px;
+  position: absolute;
+  width: 100%;
+  left: 0%;
+  cursor: pointer;
+}
+
+.mover{
+  height: 10px;
+  width: 10px;
+  background-color: rgb(221, 226, 230);
+  border-radius: 25px;
+  position: relative;
+  bottom: 3px;
+  left: 0%;
+  transition: left 0.5s;
+}
+
